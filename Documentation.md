@@ -9,21 +9,21 @@ console.log("Result: ", x); // Result: 4
 ## List of all functions
 
 #### General functions
-get(id)  
-isString(variable)  
-elem(arg)  
-val(str,diff,unit)
+[get(id)](#getid)  
+[isString(variable)](#isstringvariable)  
+[elem(arg)](#elemarg)  
+[val(str,diff,unit)](#valstrdiffunit)
 #### CSS & appearance functions
-show(arg)  
-hide(arg)  
-displayBlock(arg)  
-displayInline(arg)  
-displayInlineBlock(arg)  
-visible(arg)  
-hidden(arg)
+[show(arg)](#showarg)  
+[hide(arg)](#hidearg)  
+[displayBlock(arg)](#displayblockarg)  
+[displayInline(arg)](#displayinlinearg)  
+[displayInlineBlock(arg)](#displayinlineblockarg)  
+[visible(arg)](#visiblearg)  
+[hidden(arg)](#hiddenarg)
 #### Other functions
-addEvent(obj, event, fn)  
-addScript(path, body)
+[addEvent(obj, event, fn)](#addeventobj-event-fn)  
+[addScript(path, body)](#addscriptpath-body)
 
 # General functions
 
